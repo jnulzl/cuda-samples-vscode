@@ -1,0 +1,15 @@
+{
+    "makefile.launchConfigurations": [
+        {
+            "cwd": "/mnt/data/jnulzl/CUDA/cuda-samples/Samples/0_Introduction/matrixMul",
+            "binaryPath": "/mnt/data/jnulzl/CUDA/cuda-samples/Samples/0_Introduction/matrixMul/matrixMul",
+            "binaryArgs": []
+        }
+    ],
+    "files.associations": {
+        "*.cu": "cuda-cpp",
+        "*.cuh": "cuda-cpp",
+        "*.cj": "Cangjie",
+        "cstdlib": "cpp"
+    }
+}
